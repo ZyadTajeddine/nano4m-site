@@ -1,121 +1,28 @@
-# nano4M Structured Masking — Project Website
+# Nano4M — Multimodal Foundation Model
 
-**COM-304 Foundation Models · EPFL · 2025**
+The public project site introduces the Nano4M encoder–decoder, aligned visual and text tokens, iterative generation and distributed training. The COM-304 team study on structured masking has a dedicated section with its original benchmark values and contributor credits.
 
-> Structured Masking Strategies for nano4M on MultiCLEVR  
-> Comparing random, span, block, and mixed masking for multimodal pretraining
+[Project website](https://zyadtajeddine.github.io/nano4m-site/) · [Team study](https://zyadtajeddine.github.io/nano4m-site/extension.html) · [EPFL VILAB reference](https://github.com/EPFL-VILAB/nanoMFM)
 
----
+| Page | Content |
+| --- | --- |
+| `index.html` | Base model, architecture, generation, training, examples and sources |
+| `extension.html` | Team study overview and quantitative results |
+| `graphs.html` | Existing team charts |
+| `code.html` | Team methods and credits |
+| `slides.html`, `report.html` | Public slides and report outline |
+| `nano4m.html` | Original model notes |
+| `data.json` | Structured-masking variants and results |
+| `assets/` | Original portfolio diagrams |
 
-## Team
-
-| Name | SCIPER |
-|---|---|
-| Ayman Belbachir | 356695 |
-| Zyad Tajeddine | 362730 |
-| Ali Tahri Hassani | 375756 |
-| Nour Alaoui Ismaili | 373068 |
-
----
-
-## How to Open the Website Locally
-
-### Option 1 — Just open the file (simplest)
-
-1. Double-click `index.html` in your file explorer, or drag it into a browser window.
-2. The site works without a server for most features.
-
-> **Note:** `data.json` is loaded via `fetch()`, which may be blocked by browsers when opening files directly from disk (CORS restriction). Use Option 2 to be safe.
-
-### Option 2 — Local server (recommended)
-
-**With Python (no install needed):**
+No build step is required. The legacy team pages load JSON over HTTP.
 
 ```bash
-# Navigate to the website folder
-cd nano4m-website/
-
-# Python 3
 python -m http.server 8080
-
-# Then open: http://localhost:8080
 ```
 
-**With Node.js:**
+Open [localhost:8080](http://localhost:8080) or use the GitHub Pages deployment.
 
-```bash
-npx serve .
-# Then open the URL shown in the terminal
-```
+## Context and credits
 
-**With VS Code:**  
-Install the "Live Server" extension → right-click `index.html` → "Open with Live Server".
-
----
-
-## File Structure
-
-```
-nano4m-website/
-├── index.html          # Home page
-├── report.html         # Report download page
-├── code.html           # GitHub profiles & implementation
-├── slides.html         # Slides download page
-├── graphs.html         # Graphs & visual results
-├── style.css           # All styles
-├── script.js           # Dynamic rendering from data.json
-├── data.json           # Project data (team, models, metrics)
-├── README.md           # This file
-│
-├── final_report_IA.pdf # ← Place here (same folder as HTML)
-├── Presentation.pdf    # ← Place here (same folder as HTML)
-│
-└── assets/             # ← Create this folder for graphs
-    ├── masking_random.png
-    ├── masking_span.png
-    ├── masking_block.png
-    ├── masking_mixed.png
-    ├── training_loss_5_models.png
-    ├── image_to_text_results.png
-    └── text_to_image_results.png
-```
-
----
-
-## How to Customize
-
-### Update GitHub links
-
-Open `data.json` and replace `"https://github.com/USERNAME"` with the actual GitHub profile URL for each team member.
-
-### Add graphs
-
-1. Create an `assets/` folder next to the HTML files.
-2. Place your image files in it (see filenames above).
-3. In `graphs.html`, for each graph: remove the `<div class="graph-placeholder">` block and uncomment the `<img>` tag above it.
-
-### Update PDF files
-
-Place `final_report_IA.pdf` and `Presentation.pdf` in the **same folder** as the HTML files. The download buttons link directly to them.
-
----
-
-## Pages
-
-| Page | File | Description |
-|---|---|---|
-| Home | `index.html` | Project overview, model cards, results tables |
-| Report | `report.html` | PDF download for the final report |
-| Code | `code.html` | GitHub profiles, implementation details |
-| Slides | `slides.html` | PDF download for the presentation |
-| Graphs | `graphs.html` | Training curves & visual results (add images here) |
-
----
-
-## Technical Notes
-
-- Pure HTML/CSS/JS — no frameworks, no build step, no backend
-- Responsive design — works on mobile and desktop
-- `data.json` is used to dynamically render model cards and results tables via JavaScript
-- The site degrades gracefully: if `data.json` fails to load, static HTML fallbacks are displayed
-- Google Fonts (DM Sans, Libre Baskerville, IBM Plex Mono) loaded from CDN — requires internet
+This site documents the Nano4M educational model and a team extension from **EPFL COM-304 Foundation Models**. The separate team project was completed by Ayman Belbachir, Ali Tahri Hassani, Nour Alaoui Ismaili and Zyad Tajeddine. EPFL VILAB provides the teaching code and examples. The original 4M work is by EPFL and Apple. [EPFL reference](https://github.com/EPFL-VILAB/nanoMFM) · [4M research](https://4m.epfl.ch/)

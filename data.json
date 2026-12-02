@@ -1,4 +1,4 @@
-﻿{
+{
   "project": {
     "title": "Structured Masking Strategies for nano4M on MultiCLEVR",
     "subtitle": "Comparing random, span, block, and mixed masking for multimodal pretraining",
@@ -7,10 +7,10 @@
     "year": "2025"
   },
   "team": [
-    { "name": "Ayman Belbachir", "sciper": "356695", "github": "https://github.com/USERNAME" },
-    { "name": "Zyad Tajeddine", "sciper": "362730", "github": "https://github.com/USERNAME" },
-    { "name": "Ali Tahri Hassani", "sciper": "375756", "github": "https://github.com/USERNAME" },
-    { "name": "Nour Alaoui Ismaili", "sciper": "373068", "github": "https://github.com/USERNAME" }
+    { "name": "Ayman Belbachir", "github": "https://github.com/aymanbelbachir" },
+    { "name": "Zyad Tajeddine", "github": "https://github.com/ZyadTajeddine" },
+    { "name": "Ali Tahri Hassani", "github": "https://github.com/idk558" },
+    { "name": "Nour Alaoui Ismaili", "github": "https://github.com/nouralaoui" }
   ],
   "models": [
     {

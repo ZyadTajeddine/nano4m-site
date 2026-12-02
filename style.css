@@ -1,4 +1,4 @@
-﻿/* =====================================================
+/* =====================================================
    nano4M Project Website - style.css
    EPFL COM-304 &middot; Structured Masking Strategies
    ===================================================== */
@@ -1235,3 +1235,67 @@ footer strong { color: rgba(255,255,255,0.8); }
 .model-text-v3 { color: var(--v3); }
 .model-text-v4 { color: var(--v4); }
 
+
+/* Shared portfolio palette and accessibility for the existing research pages. */
+:root {
+  --bg: #f8fafc;
+  --bg-alt: #eef4fa;
+  --bg-soft-blue: #e3eff8;
+  --bg-dark: #102138;
+  --text: #102138;
+  --text-muted: #465b71;
+  --text-light: #5c7186;
+  --border: #cbd9e7;
+  --border-dark: #aabfd3;
+  --accent-epfl: #00698f;
+  --accent-cyan: #00698f;
+  --accent-blue: #102138;
+  --font-body: Inter, "Segoe UI", system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: Consolas, "Liberation Mono", monospace;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --bg-alt: #101e32;
+  --bg-soft-blue: #17304a;
+  --bg-soft-red: #382539;
+  --bg-soft-green: #15372e;
+  --bg-soft-amber: #352d29;
+  --bg-dark: #111f32;
+  --text: #eef6ff;
+  --text-muted: #b5c9df;
+  --text-light: #a2b7cc;
+  --border: #304861;
+  --border-dark: #45617c;
+  --accent-epfl: #7dd3fc;
+  --accent-cyan: #7dd3fc;
+  --accent-blue: #c5e9ff;
+}
+:where(a, button):focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; }
+.legacy-theme {
+  border: 1px solid var(--border-dark);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 8px;
+  min-height: 38px;
+  padding: 4px 10px;
+  white-space: nowrap;
+  font: 600 13px var(--font-body);
+  cursor: pointer;
+}
+.nav-links { gap: 3px; }
+.nav-links a { white-space: nowrap; }
+.report-availability { margin-block: 0 14px; color: var(--text-muted); }
+.hm-wrap { overflow-x: auto !important; }
+.hm-header, .hm-row { min-width: 440px; }
+:root[data-theme="dark"] canvas:is(#lossChart, #barChart, #evalChart, #r1, #r2) { background: #f8fafc; border-radius: 6px; }
+@media (max-width: 1030px) {
+  .nav-inner { position: relative; justify-content: flex-start; gap: 10px; }
+  .nav-toggle { display: block; margin-left: auto; color: var(--text); }
+  .nav-links { display: none; flex-direction: column; align-items: stretch; position: absolute; inset: var(--nav-h) 0 auto; padding: 10px 16px; background: var(--bg); border: 1px solid var(--border); }
+  .nav-links.open { display: flex; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
